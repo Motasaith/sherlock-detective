@@ -4,7 +4,7 @@
 
 Sherlock is an open-source "detective board" that helps you connect the dots in complex investigations using AI. Whether you are debugging code, solving a mystery, or researching a topic, Sherlock organizes your data into a visual node graph and uses LLMs to find hidden connections.
 
-![Sherlock Board](https://placehold.co/600x400/1e293b/white?text=Investigation+Board+Preview)
+![Sherlock Board](https://drive.google.com/file/d/1XP1Yv8gX6ScvpAvK9ffVSB-H_j-7pw3s/view?usp=sharing)
 
 ## 🚀 The Vision
 
